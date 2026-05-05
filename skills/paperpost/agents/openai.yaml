@@ -1,0 +1,4 @@
+interface:
+  display_name: "PaperPost"
+  short_description: "Turn papers into academic posters"
+  default_prompt: "Use $paperpost to generate a one-page academic poster from the provided paper, abstract, or figures."
